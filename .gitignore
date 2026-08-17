@@ -1,0 +1,40 @@
+# Office temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Video files (large)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Temporary files
+*.tmp
+*.bak
+*BACKUP*
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Credentials (IMPORTANT - never commit)
+*.json
+!graficos/*.json
+
+# Data files
+*.xlsx
+*.csv
+*.parquet
+
+# RAR/ZIP files
+*.rar
+*.zip

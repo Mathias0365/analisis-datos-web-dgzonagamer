@@ -1,0 +1,163 @@
+GUION ANTI-PREGUNTAS v3 - DGZONAGAMER (10 min)  [CORREGIDO]
+
+================================================================
+
+S1 - PORTADA (aprox. 35 s)
+"Buenos dias, docente y companeros. Somos el equipo DGZONAGAMER.
+Antes de empezar, fijo el alcance: este es un trabajo academico cuyo
+objetivo no era lograr miles de visitas, sino dominar el metodo completo
+de analitica web: construir, medir, interpretar y optimizar. El valor
+de nuestra evidencia esta en el proceso y la trazabilidad de los datos,
+no en el volumen."
+
+================================================================
+
+S2 - CONTEXTO (aprox. 40 s)
+"DGZONAGAMER es un startup gamer que nos contrato para fortalecer su
+presencia digital. Trabajamos dos canales: la fan page en Facebook, para
+difundir y crear comunidad, y la landing page en WordPress, la pagina de
+destino con el contenido y el formulario. Monitoreamos del 5 de mayo al
+10 de agosto de 2026. Todo inicio en cero, por eso nuestra linea base es
+cero: cada metrica posterior es crecimiento real medido, no estimado."
+
+================================================================
+
+S3 - HERRAMIENTAS (aprox. 55 s)
+"Usamos herramientas gratuitas y estandar, cada una con un proposito:
+GA4 mide eventos, cada interaccion del usuario; Google Search Console
+valida si Google indexo el sitio y en que posicion aparece; PageSpeed
+Insights mide la velocidad; Looker Studio arma el dashboard ejecutivo.
+Y tres plugins en WordPress: Yoast SEO optimiza titulos, descripciones y
+sitemap; Smush comprime las imagenes para que pesen menos; y WP Super
+Cache guarda una copia rapida (cache) de las paginas para acelerar la
+carga. Juntos atacan SEO, peso y velocidad."
+
+================================================================
+
+S4 - FAN PAGE (aprox. 40 s)
+"La fan page inicio con cero seguidores, alcance e interacciones. Ese
+cero es nuestra linea base: en analitica, sin dato de partida no hay
+medicion. Tras publicar contenido constante y correr campanas, llegamos
+a 15 de alcance y 15 visitas, con seguidores en crecimiento. Todo lo que
+veran despues se mide contra esa linea base."
+
+================================================================
+
+S5 - SEO Y SEM (aprox. 1 min 15 s)
+"Diferenciemos dos estrategias: SEO es posicionamiento organico, que
+Google te encuentre por calidad; y SEM es trafico pagado, que tus
+anuncios aparezcan para un publico segmentado.
+
+En SEO trabajamos palabras clave gamer ('juegos', 'Resident Evil',
+'resena'), optimizamos titulos y descripciones con Yoast, generamos el
+sitemap, el archivo que le dice a Google que paginas indexar, y
+mejoramos la velocidad.
+
+Aqui los Core Web Vitals, las metricas oficiales de Google sobre
+experiencia de carga. Son tres: LCP, cuanto tarda en aparecer el
+contenido principal (el nuestro: 7,5 s, alto); FCP, el primer contenido
+(3,4 s); y CLS, cuanto se mueve la pagina al cargar (el nuestro es 0,
+perfecto). Obtuvimos 64/100. Por que el LCP es alto? Por el hosting
+gratuito, que limita la velocidad del servidor; es una limitacion
+asumida, no un error.
+
+En SEM corrimos campanas de prueba en Facebook Ads segmentadas a jovenes
+gamers. El resultado conjunto: sesiones +1400% y eventos +842%."
+
+================================================================
+
+S6 - GA4 Y EVENTOS (aprox. 1 min)
+"Instalamos la propiedad GA4 'Blog de Videojuegos' y la vinculamos a la
+landing con Site Kit y Yoast, que inyectan el codigo de medicion sin
+tocar el HTML.
+
+Definamos las metricas: un usuario es una persona; una sesion es cada
+ingreso; un evento es cada accion. Registramos 41 usuarios, 71 sesiones
+y 503 eventos, o sea ~1,7 sesiones por usuario y ~7 eventos por sesion:
+senal de interaccion real, no solo visitas.
+
+Configuramos eventos que forman un embudo: el usuario llega
+(session_start), navega (page_view, scroll), interactua (click,
+clic_redes_sociales) y, al final, llena el formulario (form_start,
+form_submit). Medimos la conversion con 56 visitas al contenido del
+certificado ITSE y 4 formularios enviados por 2 de 41 usuarios (~4,9%).
+La conversion es baja, y eso es un hallazgo, no un fracaso: demuestra
+que el embudo funciona pero tiene margen de mejora."
+
+================================================================
+
+S7 - ADQUISICION (aprox. 50 s)
+"De donde llego el trafico? Direct (22 usuarios, 53,7%): visitas que
+entran escribiendo la URL o desde favoritos, trafico que ya conoce la
+marca. Paid Search (18 usuarios, 43,9%): los anuncios de Google. El
+2,4% restante es Referral: enlaces desde otros sitios. El pico de
+campana, del 6 de mayo al 2 de junio, concentro 30 sesiones: 15
+directas y 15 pagadas. Dato clave: la mitad del trafico fue pagado...
+veamos que hicieron esos usuarios."
+
+================================================================
+
+S8 - COMPORTAMIENTO Y CONVERSION (aprox. 1 min 10 s)
+"Este es el analisis central, en tres pasos.
+
+Paso 1 - Que medimos. El porcentaje de interaccion, sesiones donde el
+usuario actuo, y el rebote, sesiones de una sola pagina donde entro y se
+fue.
+
+Paso 2 - Que encontramos. En Direct, interes genuino: 272 segundos de
+duracion promedio, 21 de 52 sesiones con interaccion (40,4%) y rebote
+de 59,6%. En cambio, Paid Search reboto al 100%.
+
+Paso 3 - Interpretacion honesta. Las paginas mas vistas fueron Inicio
+(75), JUEGOS (24) y Novedades (13); la conversion fue 4 form_submit y 56
+visitas al certificado ITSE. La conclusion no la ocultamos: el anuncio
+traia gente, pero el mensaje no coincidia con la landing, y por eso no
+interactuaban. Ese es exactamente el hallazgo que la analitica debe
+detectar: ahora sabemos que corregir."
+
+================================================================
+
+S9 - DASHBOARD (aprox. 45 s)
+"Todo lo consolidamos en un dashboard publico de Looker Studio. Contiene
+los KPIs: usuarios, sesiones, paginas vistas e interaccion; la evolucion
+por fecha para ver el pico de campana; los canales (Direct vs Paid
+Search) y el desglose por pais. Es monitoreo ejecutivo: con un vistazo
+decides si la campana funciona o hay que ajustarla. Esta publicado y
+pueden consultarlo en vivo con esta URL."
+
+================================================================
+
+S10 - PUBLICO Y BITACORA (aprox. 50 s)
+"El publico principal fue peruano: 46 sesiones, 16 usuarios y 117 page
+views, mas una sesion de Paises Bajos y una de Argentina. El pico fue en
+la semana 3, con 15 usuarios y 15 sesiones, coincidiendo con el
+lanzamiento SEO/SEM. En organico, Search Console confirmo la indexacion:
+7 impresiones con posicion media 3,4, cuando Google nos mostro,
+aparecimos en las primeras posiciones. El volumen es bajo, pero la
+indexacion y la posicion alta validan el SEO tecnico."
+
+================================================================
+
+S11 - CONCLUSIONES (aprox. 50 s)
+"Cerro el circulo: pasamos de cero a 41 usuarios y 503 eventos, con
++1400% en sesiones y +842% en eventos. Lo valioso es que aprendimos: el
+SEO es el motor sostenible; el SEM necesita alinearse con la landing; y
+el monitoreo continuo vuelve accionables los datos. Cada conclusion sale
+de los reportes, no de suposiciones."
+
+================================================================
+
+S12 - RECOMENDACIONES Y CIERRE (aprox. 1 min)
+"Las recomendaciones nacen de los datos.
+1) Optimizar la landing para el trafico pagado y anadir palabras clave
+   negativas: terminos que excluimos para que el anuncio no se muestre
+   en busquedas irrelevantes, por ejemplo, si reseñamos 'juegos',
+   excluir 'juegos gratis' o 'juegos de azar', evitando clics y gasto
+   inutil.
+2) Implementar Email Marketing y publicidad display.
+3) Redisenar los CTA, los llamados a la accion, los botones que invitan
+   a actuar, como 'Leer resena', 'Ver juegos' o 'Registrarse', y definir
+   eventos de conversion explicitos en GA4.
+4) Mantener el sitemap y dar seguimiento a la posicion media 3,4.
+Con esto, DGZONAGAMER pasa de visibilidad inicial a crecimiento
+sostenido. Muchas gracias, quedamos atentos a sus preguntas."
